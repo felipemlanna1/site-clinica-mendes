@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --charcoal:#2D3436;--charcoal-l:#3D4446;
+  --copper:#B87333;--copper-d:#9A5F29;--copper-glow:rgba(184,115,51,0.1);
+  --bg:#FAFAF9;--bg2:#F2F1EF;
+  --dark:#1A1A19;--white:#FFFFFF;--gray:#6B6E6F;--text:#4A4D4E;
+  --font-head:'DM Serif Display',serif;--font-body:'DM Sans',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--bg);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3{color:var(--charcoal);font-family:var(--font-head)}
+a{text-decoration:none;color:inherit}
+.sp{padding:100px 24px}
+.mx{max-width:1000px;margin:0 auto}
+::selection{background:var(--copper);color:var(--white)}
